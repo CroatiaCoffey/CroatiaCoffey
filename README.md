@@ -1,16 +1,27 @@
-## Hi there 👋
+# Hello world, I'm CroatiaCoffey ✌️
 
-<!--
-**CroatiaCoffey/CroatiaCoffey** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Full-stack engineer · Exploring Rust
 
-Here are some ideas to get you started:
+I'm a full-stack engineer. Always be shipping.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Currently
+
+- 📚 Learning Elixir and PHP
+- 🧪 Exploring Linux
+
+## Things I'm into
+
+- distributed systems
+- side projects
+- distributed systems
+
+## Off the clock
+
+- ⚡ I learned Git before I learned HTML.
+
+## About me
+
+- 🔭 Currently building a small CLI tool
+- 🎯 Interested in distributed systems and side projects
+
+_Feel free to reach out if something here resonates._
